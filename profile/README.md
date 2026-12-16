@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sumashuku-science-club/logo/main/logo/logo-with-name.svg" alt="須磨学園夙川中学校・高等学校 理科研究部" height="72">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumashuku-science-club/logo/main/logo/white/logo-with-name.svg"><img src="https://raw.githubusercontent.com/sumashuku-science-club/logo/main/logo/logo-with-name.svg" alt="須磨学園夙川中学校・高等学校 理科研究部" height="72"></picture>
 </p>
 
 須磨学園夙川中学校・高等学校 理科研究部の GitHub です。
